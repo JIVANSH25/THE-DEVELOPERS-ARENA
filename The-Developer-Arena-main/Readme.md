@@ -22,11 +22,11 @@ This internship is designed to help me:
 | ✅ Week 1 | Python Basics                  | Personal Information Manager | Completed   |
 | ✅ Week 2 | Control Flow & Data Structures | Student Grade Calculator     | Completed   |
 | ✅ Week 3 | Functions & Dictionaries       | Contact Management System    | Completed   |
-| 🟡 Week 4 | File Handling                  | Personal Finance Tracker     | In Progress |
-| ⏳ Week 5 | Object-Oriented Programming    | Library Management System    | Pending     |
-| ⏳ Week 6 | External Libraries & APIs      | Weather Application          | Pending     |
-| ⏳ Week 7 | Data Analysis with Pandas      | Sales Data Analysis          | Pending     |
-| ⏳ Week 8 | Capstone Project               | Inventory Management System  | Pending     |
+| ✅ Week 4 | File Handling                  | Personal Finance Tracker     | Completed   |
+| ✅ Week 5 | Object-Oriented Programming    | Library Management System    | Completed   |
+| ✅ Week 6 | External Libraries & APIs      | Weather Application          | Completed   |
+| ✅ Week 7 | Data Analysis with Pandas      | Sales Data Analysis          | Completed   |
+| 💡 Week 8 | Capstone Project               | Inventory Management System  | In-progress |
 
 > 🧠 *Progress will be updated weekly as projects are completed.*
 
@@ -106,10 +106,10 @@ This internship is designed to help me:
 
 ## 🧑‍💻 Author
 
-**👋 JIVANSH ANAND **  
-B.Tech CSE | AI Enthusiast | Full Stack & Python Developer | Cybersecurity & Ethical Hacking  
-📧 Email: jivansh95anand@gmail.com   
-💼 LinkedIn: https://www.linkedin.com/in/jivanshanand
+**👋 Jivansh Anand**  
+B.Tech CSE | AI Enthusiast | Full Stack & Python Developer  
+📧 Email: [anandjivansh@gmail.com](mailto:anandjivansh@gmail.com)  
+💼 LinkedIn: [https://www.linkedin.com/in/jivanshanand/](https://www.linkedin.com/in/jivanshanand/)
 
 ---
 
